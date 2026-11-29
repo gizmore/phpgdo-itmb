@@ -2,6 +2,7 @@
 namespace GDO\ITMB;
 
 use GDO\Core\GDO_Module;
+use GDO\Core\Module_Core;
 use GDO\Core\Method;
 use GDO\Core\Website;
 use GDO\Favicon\Module_Favicon;
@@ -74,6 +75,11 @@ final class Module_ITMB extends GDO_Module
 		GDT_Page::instance()->topBar()->addField(GDT_Headline::make()->level(1)
 			->textRaw($link->render()));
         GDT_Page::instance()->bottomBar()->addField(GDT_Link::make('link_pricing')->href($this->href('Pricing')));
+        if (!Module_Core::instance()->cfgShowImpressum())
+        {
+            GDT_Page::instance()->bottomBar()->addField(
+                GDT_Link::make('impressum')->href(href('Core', 'Impressum'))->icon('legal'));
+        }
         GDT_Page::instance()->leftBar()->addField(GDT_Link::make('link_pricing')->href($this->href('Pricing')));
         GDT_Page::instance()->leftBar()->addField(GDT_Link::make('link_cv')->href($this->href('CV')));
 	}

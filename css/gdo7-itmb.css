@@ -12,3 +12,15 @@ td, th {
     height: auto;
     margin: 2rem auto;
 }
+
+.itmb-impressum-details {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.itmb-impressum-details img {
+    max-width: 100%;
+    height: auto;
+}

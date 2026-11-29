@@ -1,14 +1,6 @@
 <?php
-namespace GDO\ITMB\thm\itmp\Core\tpl\page;
+declare(strict_types=1);
 
-use GDO\User\GDO_User;
+use GDO\Core\GDT_Template;
 
-?>
-<h2><?=sitename()?></h2>
-<p><?=t('itmb_impressum_info')?></p>
-<?php
-foreach (GDO_User::admins() as $admin)
-{
-	echo $admin->renderCard();
-}
-?>
+echo GDT_Template::php('ITMB', 'page/impressum.php');

@@ -6,6 +6,8 @@ return [
 
 	'itmb_privacy_h2' => 'Privacy',
 	'itmb_impressum_h2' => 'Impressum',
+	'itmb_impressum_region' => 'Lower Saxony',
+	'itmb_impressum_country' => 'Germany',
 
 	'itmb_impressum_info' => 'Responsible for the content is:',
 
